@@ -17,13 +17,6 @@ Windows için sade, hızlı ve kurulum gerektirmeyen video indirme uygulaması.
 - **Açık / Koyu Tema:** Windows temanıza otomatik uyum sağlar, üst köşedeki düğmeyle istediğiniz zaman değiştirebilirsiniz
 - **Tek Tıkla Güncelleme:** Yeni sürüm çıktığında uygulama içinden tek tıkla güncellenir ve yenilikleri gösterir
 
-## Kısayollar
-
-- `Ctrl + V` — Bağlantı yapıştır
-- `Enter` — İndirmeyi başlat (`Shift + Enter` yeni satır)
-- `Ctrl + M` — Video / MP3 arası geçiş
-- `Esc` — İndirmeyi iptal et
-
 ## Lisans
 
 [MIT Lisansı](LICENSE) ile dağıtılmaktadır.
